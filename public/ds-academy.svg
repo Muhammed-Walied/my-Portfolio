@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09111E"/>
+      <stop offset="100%" stop-color="#0F292E"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg2)"/>
+  <rect x="44" y="44" width="712" height="362" rx="18" fill="none" stroke="#1E3A42" stroke-width="1.5"/>
+  <text x="84" y="128" fill="#06B6D4" font-family="monospace" font-size="16" font-weight="600" letter-spacing="3">INTERACTIVE DSA LEARNING PLATFORM</text>
+  <text x="84" y="205" fill="#F8FAFC" font-family="sans-serif" font-size="56" font-weight="800">DS Academy</text>
+  <text x="84" y="252" fill="#94A3B8" font-family="sans-serif" font-size="22">8 Visualizers • 43 TypeScript Challenges • Web Worker Sandbox</text>
+  <g font-family="monospace" font-size="15" fill="#E2E8F0">
+    <rect x="84" y="304" width="118" height="34" rx="8" fill="#0B1622" stroke="#06B6D4" stroke-width="1"/>
+    <text x="143" y="326" text-anchor="middle">Next.js 16</text>
+    <rect x="216" y="304" width="150" height="34" rx="8" fill="#0B1622" stroke="#10B981" stroke-width="1"/>
+    <text x="291" y="326" text-anchor="middle">Monaco Editor</text>
+    <rect x="380" y="304" width="114" height="34" rx="8" fill="#0B1622" stroke="#334155" stroke-width="1"/>
+    <text x="437" y="326" text-anchor="middle">Supabase</text>
+    <rect x="508" y="304" width="102" height="34" rx="8" fill="#0B1622" stroke="#334155" stroke-width="1"/>
+    <text x="559" y="326" text-anchor="middle">Vitest</text>
+  </g>
+</svg>

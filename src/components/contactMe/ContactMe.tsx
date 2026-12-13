@@ -21,7 +21,7 @@ export const ContactMe = () => {
   const [toastOpen, setToastOpen] = useState<boolean>(false);
 
   const handleCopyEmail = () => {
-    navigator.clipboard.writeText('muhammedmahrous48@gmail.com');
+    navigator.clipboard.writeText('mohammed.mahrous224@gmail.com');
     setCopied(true);
     setToastOpen(true);
     setTimeout(() => setCopied(false), 2500);
@@ -53,7 +53,7 @@ export const ContactMe = () => {
       <Container maxWidth="lg">
         <SectionsHeader
           header="Get In Touch"
-          subtitle="Have a project in mind, a mobile opportunity, or just want to connect? Let's talk!"
+          subtitle="Have a web or mobile role, freelance project, or question? Send a message."
         />
 
         {/* Master Unified Contact Card */}
@@ -150,7 +150,7 @@ export const ContactMe = () => {
                     mb: 4,
                   }}
                 >
-                  I'm always excited to hear about new mobile applications, engineering challenges, or freelance collaborations.
+                  Open to frontend web, React Native mobile roles, and freelance engineering work.
                 </CustomTypography>
 
                 {/* Direct Contact Blocks */}
@@ -187,7 +187,7 @@ export const ContactMe = () => {
                         </CustomTypography>
                         <Box
                           component="a"
-                          href="mailto:muhammedmahrous48@gmail.com"
+                          href="mailto:mohammed.mahrous224@gmail.com"
                           sx={{
                             fontSize: { xs: '0.85rem', sm: '0.925rem' },
                             fontWeight: 600,
@@ -198,7 +198,7 @@ export const ContactMe = () => {
                             '&:hover': { color: 'primary.main' },
                           }}
                         >
-                          muhammedmahrous48@gmail.com
+                          mohammed.mahrous224@gmail.com
                         </Box>
                       </Box>
                     </Box>

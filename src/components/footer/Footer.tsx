@@ -90,7 +90,7 @@ export const Footer = () => {
             <Tooltip title="Email">
               <IconButton
                 component="a"
-                href="mailto:muhammedmahrous48@gmail.com"
+                href="mailto:mohammed.mahrous224@gmail.com"
                 size="small"
                 sx={{
                   color: 'text.secondary',

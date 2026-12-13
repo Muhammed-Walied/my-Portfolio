@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg3)"/>
+  <rect x="44" y="44" width="712" height="362" rx="18" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <text x="84" y="128" fill="#10B981" font-family="monospace" font-size="16" font-weight="600" letter-spacing="3">OFFLINE DESKTOP POS APPLICATION</text>
+  <text x="84" y="205" fill="#F8FAFC" font-family="sans-serif" font-size="56" font-weight="800">Cashier POS</text>
+  <text x="84" y="252" fill="#94A3B8" font-family="sans-serif" font-size="22">Arabic POS • Local SQLite • Barcodes • RSA Licensing</text>
+  <g font-family="monospace" font-size="15" fill="#E2E8F0">
+    <rect x="84" y="304" width="110" height="34" rx="8" fill="#111827" stroke="#06B6D4" stroke-width="1"/>
+    <text x="139" y="326" text-anchor="middle">Electron</text>
+    <rect x="208" y="304" width="128" height="34" rx="8" fill="#111827" stroke="#10B981" stroke-width="1"/>
+    <text x="272" y="326" text-anchor="middle">TypeScript</text>
+    <rect x="350" y="304" width="102" height="34" rx="8" fill="#111827" stroke="#334155" stroke-width="1"/>
+    <text x="401" y="326" text-anchor="middle">SQLite</text>
+    <rect x="466" y="304" width="114" height="34" rx="8" fill="#111827" stroke="#334155" stroke-width="1"/>
+    <text x="523" y="326" text-anchor="middle">Recharts</text>
+  </g>
+</svg>

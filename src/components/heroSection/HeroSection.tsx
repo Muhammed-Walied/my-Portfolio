@@ -10,7 +10,7 @@ import { AnimationText } from '../animation/AnimationText';
 import { motion } from 'framer-motion';
 import AnchorLink from 'react-anchor-link-smooth-scroll';
 import { useTheme } from '@mui/material/styles';
-import { CV_LINK } from '../../constants/links';
+import { CV_LINK, SOCIAL_LINKS } from '../../constants/links';
 
 export const HeroSection = () => {
   const theme = useTheme();
@@ -168,7 +168,7 @@ export const HeroSection = () => {
 
                 <Chip
                   icon={<TbBrandReactNative size={16} style={{ color: '#06B6D4' }} />}
-                  label="Primary: Mobile App Development"
+                  label="Frontend Web & React Native"
                   size="small"
                   sx={{
                     fontWeight: 600,
@@ -223,7 +223,7 @@ export const HeroSection = () => {
                   display: 'inline-block',
                 }}
               >
-                Mobile Application Developer • React Native Specialist
+                Frontend &amp; Mobile Developer • React, Next.js &amp; React Native
               </CustomTypography>
             </motion.div>
 
@@ -248,7 +248,7 @@ export const HeroSection = () => {
                 }}
               >
                 <CustomTypography sx={{ fontSize: '0.825rem', color: 'text.secondary', fontWeight: 500 }}>
-                  ⚡ Currently expanding into Backend with:
+                  Backend exposure:
                 </CustomTypography>
                 <Box sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
                   <Chip
@@ -297,7 +297,7 @@ export const HeroSection = () => {
                   mb: 3.5,
                 }}
               >
-                I'm a Mobile Application Developer specializing in crafting high-performance, seamless cross-platform mobile experiences with React Native & Android. While mobile development is my core passion and specialty, I also build web applications and I am currently actively learning backend development using Java and Spring Boot to engineer robust full-stack solutions.
+                Frontend and Mobile Developer based in Cairo, Egypt, with a Computer Science degree from Cairo University. I build web applications with React, Next.js, and TypeScript, cross-platform mobile apps with React Native, and desktop tools with Electron.
               </CustomTypography>
             </motion.div>
 
@@ -491,7 +491,7 @@ export const HeroSection = () => {
                 <Tooltip title="Send Email">
                   <IconButton
                     component="a"
-                    href="mailto:muhammedmahrous48@gmail.com"
+                    href={SOCIAL_LINKS.email}
                     sx={{
                       color: 'text.primary',
                       backgroundColor: isDark

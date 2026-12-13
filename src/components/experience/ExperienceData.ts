@@ -1,24 +1,33 @@
 export const experienceData = [
   {
-    company: 'IN-Hand',
-    position: 'freelance',
-    date: 'Aug 2023 - Feb 2024',
+    company: 'EIFFEL WebStore',
+    position: 'Frontend Engineer — Freelance',
+    date: '2026',
     description: [
-      'Developed customizable mobile application for multivendor shopping using React Native, resulting in 20% increase in customer engagement.',
-      'Implemented delivery feature that reduced product delivery times by 30%, significantly enhancing customer experience.',
-      'Created seller feature enabling individuals to list and sell wide range of products, leading to 15% growth in seller registrations.',
-      'Integrated notifications feature to keep users informed of important updates and order statuses, improving user retention by 25%.',
-      'Incorporated animations to enhance overall user interface and create more engaging user experience.',
+      'Built the bilingual (English / Arabic RTL) menswear storefront and admin dashboard with React 19, TypeScript, Vite, Tailwind CSS, TanStack Query, and Zustand.',
+      'Implemented JWT authentication with automatic token refresh via an Axios interceptor retry queue and anonymous catalog fallback.',
+      'Wired TanStack Query optimistic updates for catalog and order mutations, Cloudinary image uploads, and an Egyptian checkout flow (governorates, COD, InstaPay).',
+      'Wrote unit and component tests with Vitest and React Testing Library, and configured deployment to GitHub Pages and Firebase Hosting.',
     ],
   },
   {
-    company: 'Flare Fitness App',
-    position: 'freelance',
-    date: 'Mar 2024 - Present',
+    company: 'FLARE Fitness App',
+    position: 'Mobile Engineer — Freelance',
+    date: 'Mar 2025 - Jun 2025',
     description: [
-      'Developed a fitness application for trainers and coaches to manage their clients and workout plans.',
-      'Implemented features for creating and assigning workout plans, tracking progress, and communicating with clients.',
-      'Designed and developed a user-friendly interface for both trainers and clients.',
+      'Built separate Trainee and Trainer interfaces in React Native and TypeScript for subscription-based fitness programs with session-by-session video content.',
+      'Implemented trainer tools to create training programs, view active subscribers, and handle cancellations.',
+      'Structured reusable screen components and navigation flows for iOS and Android.',
+    ],
+  },
+  {
+    company: 'INHAND',
+    position: 'Mobile Engineer — Freelance',
+    date: 'Aug 2023 - Feb 2024',
+    description: [
+      'Built seller tools for product CRUD, categories, promotional offers, and order approval using React Native, Expo, and Redux Toolkit.',
+      'Implemented multi-store customer ordering, Cash on Delivery checkout, and order status tracking.',
+      'Designed delivery workflows with zone-based order visibility, daily order limits, and role-based authentication.',
     ],
   },
 ];
