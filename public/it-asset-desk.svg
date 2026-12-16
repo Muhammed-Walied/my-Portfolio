@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg4)"/>
+  <rect x="44" y="44" width="712" height="362" rx="18" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <text x="84" y="128" fill="#06B6D4" font-family="monospace" font-size="16" font-weight="600" letter-spacing="3">LAN INVENTORY &amp; MAINTENANCE SUITE</text>
+  <text x="84" y="205" fill="#F8FAFC" font-family="sans-serif" font-size="54" font-weight="800">IT Asset Desk</text>
+  <text x="84" y="252" fill="#94A3B8" font-family="sans-serif" font-size="21">Zebra ZPL Arabic Barcodes • Fault Tickets • Express + SQLite LAN API</text>
+  <g font-family="monospace" font-size="15" fill="#E2E8F0">
+    <rect x="84" y="304" width="126" height="34" rx="8" fill="#0F172A" stroke="#06B6D4" stroke-width="1"/>
+    <text x="147" y="326" text-anchor="middle">Electron 34</text>
+    <rect x="224" y="304" width="108" height="34" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+    <text x="278" y="326" text-anchor="middle">React 19</text>
+    <rect x="346" y="304" width="108" height="34" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+    <text x="400" y="326" text-anchor="middle">Express</text>
+    <rect x="468" y="304" width="102" height="34" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+    <text x="519" y="326" text-anchor="middle">SQLite</text>
+  </g>
+</svg>

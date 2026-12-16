@@ -7,7 +7,7 @@ export const experienceData = [
       'Built the bilingual (English / Arabic RTL) menswear storefront and admin dashboard with React 19, TypeScript, Vite, Tailwind CSS, TanStack Query, and Zustand.',
       'Implemented JWT authentication with automatic token refresh via an Axios interceptor retry queue and anonymous catalog fallback.',
       'Wired TanStack Query optimistic updates for catalog and order mutations, Cloudinary image uploads, and an Egyptian checkout flow (governorates, COD, InstaPay).',
-      'Wrote unit and component tests with Vitest and React Testing Library, and configured deployment to GitHub Pages and Firebase Hosting.',
+      'Wrote unit and component tests with Vitest and React Testing Library, and deployed to Firebase Hosting.',
     ],
   },
   {
